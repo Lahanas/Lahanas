@@ -24,53 +24,26 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=30&section=footer" alt="divider" />
 </p>
 
-### 🧠 learning
-security · robotics · systems · networks<br>
-how things break — and how to build them back stronger
+### 👋 about me
+- 🎓 Computer Engineering student at **Concordia University**
+- 💼 open to **software engineering internships**: backend, security, robotics
+- 🛠️ I build full-stack web apps, AI-powered tools and computer vision pipelines
+- 🔍 interested in security, systems, networks and performance
+- 🏃 outside of code: swim · bike · run · travel
 
-### 🛠️ focus
-security · backend · robotics · performance<br>
-break it before someone else does, build it to scale
+### 🧰 tech stack
+**languages**<br>
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,html,css" alt="C++, Java, Python, JavaScript, TypeScript, HTML, CSS" />
 
-### 🏃 training
-swim · bike · run · travel<br>
-what stays after the finish line: discipline
+**frameworks & libraries**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,flask,opencv" alt="React, Next.js, Node.js, Tailwind, Flask, OpenCV" />
 
-### 🚀 building
-full-stack apps · AI tools · computer vision<br>
-ship small, ship often, learn from what breaks
+**data & tools**<br>
+<img src="https://skillicons.dev/icons?i=postgresql,mongodb,kubernetes,git,vercel" alt="PostgreSQL, MongoDB, Kubernetes, Git, Vercel" />
 
-### 📦 projects
-**[StoreCraft](https://github.com/Lahanas/StoreCraft-ai)** · e-commerce store with an AI shopping assistant that searches, recommends and adds to cart<br>
-<sub>Next.js · TypeScript · Stripe · Sanity · Clerk · [live demo](https://store-craft-ai.vercel.app)</sub>
-
-**[CourtVision](https://github.com/Lahanas/Real-Time-Basketball-Analytics-Pipeline)** · basketball video in, player tracking, possession, passes and speed stats out<br>
-<sub>Python · YOLOv8-pose · ByteTrack · OpenCV</sub>
-
-**[Resumind](https://github.com/Lahanas/ai-resume-analyzer)** · AI resume analyzer with ATS scoring and keyword matching against a job description<br>
-<sub>React Router · TypeScript · Puter.js</sub>
-
-**[PaintWise](https://github.com/Lahanas/PaintWise)** · paint calculator with wall color preview, accounts and cloud-saved projects<br>
-<sub>JavaScript · [live demo](https://paintwise-ten.vercel.app)</sub>
-
-**[AI Medical Chatbot](https://github.com/Lahanas/AI-Medical-Chatbot-main)** · medical Q&A chatbot using retrieval-augmented generation<br>
-<sub>LangChain · Pinecone · LLaMA 3 via Groq · Flask</sub>
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=30&section=header" alt="divider" />
-</p>
-
-![](https://skillicons.dev/icons?i=cpp,java,python,js,ts,css,react,nextjs,tailwind,nodejs,flask,opencv,postgresql,mongodb,kubernetes,git&perline=8)
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=30&section=footer" alt="divider" />
-</p>
-
-### 📬 contact
-[linkedin](https://linkedin.com/in/anas-lahna)
-
-open to software, security, and robotics engineering roles
+### 📫 let's connect
+<a href="https://linkedin.com/in/anas-lahna"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://lahanas.github.io/portfolio-website/"><img src="https://img.shields.io/badge/Portfolio-16213e?style=for-the-badge" alt="Portfolio" /></a>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=100&section=footer" alt="footer" />
