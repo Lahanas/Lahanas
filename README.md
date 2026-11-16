@@ -25,11 +25,9 @@
 </p>
 
 ### 👋 about me
-- 🎓 Computer Engineering student at **Concordia University**
-- 💼 open to **software engineering internships**: backend, security, robotics
-- 🛠️ I build full-stack web apps, AI-powered tools and computer vision pipelines
-- 🔍 interested in security, systems, networks and performance
-- 🏃 outside of code: swim · bike · run · travel
+I'm a Computer Engineering student at Concordia University. Most of what I build is full-stack web apps, plus some computer vision, like a tracker that turns basketball footage into player stats. I'm most interested in backend and security, and I'm looking for a software engineering internship.
+
+Outside of code I swim, bike and run.
 
 ### 🧰 tech stack
 **languages**<br>
@@ -39,10 +37,16 @@
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,flask,opencv" alt="React, Next.js, Node.js, Tailwind, Flask, OpenCV" />
 
 **data & tools**<br>
-<img src="https://skillicons.dev/icons?i=postgresql,mongodb,kubernetes,git,vercel" alt="PostgreSQL, MongoDB, Kubernetes, Git, Vercel" />
+<img src="https://skillicons.dev/icons?i=postgresql,mongodb,git,vercel" alt="PostgreSQL, MongoDB, Git, Vercel" />
+
+**cloud & devops**<br>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,linux" alt="AWS, Docker, Kubernetes, GitHub Actions, Linux" />
+
+**currently learning**<br>
+<img src="https://skillicons.dev/icons?i=ruby,rails,graphql,go,redis,swift" alt="Ruby, Rails, GraphQL, Go, Redis, Swift" />
 
 ### 📫 let's connect
-<a href="https://linkedin.com/in/anas-lahna"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/anaslahna/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://lahanas.github.io/portfolio-website/"><img src="https://img.shields.io/badge/Portfolio-16213e?style=for-the-badge" alt="Portfolio" /></a>
 
 <p align="center">
