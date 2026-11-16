@@ -25,9 +25,13 @@
 </p>
 
 ### 👋 about me
-I'm a Computer Engineering student at Concordia University. Most of what I build is full-stack web apps, plus some computer vision, like a tracker that turns basketball footage into player stats. I'm most interested in backend and security, and I'm looking for a software engineering internship.
+I'm a Computer Engineering student at **Concordia University** who likes building reliable systems, from hardware up to the cloud. I'm into **robotics**, **software** and **cybersecurity**, and I care about how systems scale, how they fail, and how to keep them secure.
 
-Outside of code I swim, bike and run.
+Currently a Security & Systems Engineering intern at **Lockheed Martin**.
+
+Outside of code I swim, bike and run. Same lesson everywhere:
+
+<p align="center"><i>"Motivation gets you started. Discipline keeps you shipping."</i></p>
 
 ### 🧰 tech stack
 <img src="https://skillicons.dev/icons?i=python,cpp,java,ts,react,nextjs,nodejs,flask,opencv,postgresql,docker,linux&perline=12" alt="Python, C++, Java, TypeScript, React, Next.js, Node.js, Flask, OpenCV, PostgreSQL, Docker, Linux" />
