@@ -36,17 +36,32 @@ break it before someone else does, build it to scale
 swim · bike · run · travel<br>
 what stays after the finish line: discipline
 
-### 🧭 beliefs
-systems fail. people adapt.
-break it to understand it, build it so it holds.
-leave it better than you found it.
+### 🚀 building
+full-stack apps · AI tools · computer vision<br>
+ship small, ship often, learn from what breaks
+
+### 📦 projects
+**[StoreCraft](https://github.com/Lahanas/StoreCraft-ai)** · e-commerce store with an AI shopping assistant that searches, recommends and adds to cart<br>
+<sub>Next.js · TypeScript · Stripe · Sanity · Clerk · [live demo](https://store-craft-ai.vercel.app)</sub>
+
+**[CourtVision](https://github.com/Lahanas/Real-Time-Basketball-Analytics-Pipeline)** · basketball video in, player tracking, possession, passes and speed stats out<br>
+<sub>Python · YOLOv8-pose · ByteTrack · OpenCV</sub>
+
+**[Resumind](https://github.com/Lahanas/ai-resume-analyzer)** · AI resume analyzer with ATS scoring and keyword matching against a job description<br>
+<sub>React Router · TypeScript · Puter.js</sub>
+
+**[PaintWise](https://github.com/Lahanas/PaintWise)** · paint calculator with wall color preview, accounts and cloud-saved projects<br>
+<sub>JavaScript · [live demo](https://paintwise-ten.vercel.app)</sub>
+
+**[AI Medical Chatbot](https://github.com/Lahanas/AI-Medical-Chatbot-main)** · medical Q&A chatbot using retrieval-augmented generation<br>
+<sub>LangChain · Pinecone · LLaMA 3 via Groq · Flask</sub>
 
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=30&section=header" alt="divider" />
 </p>
 
-![](https://skillicons.dev/icons?i=cpp,java,python,js,ts,css,react,nodejs,postgresql,mongodb,kubernetes,git)
+![](https://skillicons.dev/icons?i=cpp,java,python,js,ts,css,react,nextjs,tailwind,nodejs,flask,opencv,postgresql,mongodb,kubernetes,git&perline=8)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=30&section=footer" alt="divider" />
