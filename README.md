@@ -30,20 +30,7 @@ I'm a Computer Engineering student at Concordia University. Most of what I build
 Outside of code I swim, bike and run.
 
 ### 🧰 tech stack
-**languages**<br>
-<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,html,css" alt="C++, Java, Python, JavaScript, TypeScript, HTML, CSS" />
-
-**frameworks & libraries**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,flask,opencv" alt="React, Next.js, Node.js, Tailwind, Flask, OpenCV" />
-
-**data & tools**<br>
-<img src="https://skillicons.dev/icons?i=postgresql,mongodb,git,vercel" alt="PostgreSQL, MongoDB, Git, Vercel" />
-
-**cloud & devops**<br>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,linux" alt="AWS, Docker, Kubernetes, GitHub Actions, Linux" />
-
-**currently learning**<br>
-<img src="https://skillicons.dev/icons?i=ruby,rails,graphql,go,redis,swift" alt="Ruby, Rails, GraphQL, Go, Redis, Swift" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,ts,react,nextjs,nodejs,flask,opencv,postgresql,docker,linux&perline=12" alt="Python, C++, Java, TypeScript, React, Next.js, Node.js, Flask, OpenCV, PostgreSQL, Docker, Linux" />
 
 ### 📫 let's connect
 <a href="https://www.linkedin.com/in/anaslahna/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
